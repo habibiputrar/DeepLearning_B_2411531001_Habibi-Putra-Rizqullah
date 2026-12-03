@@ -27,7 +27,7 @@ Kumpulan notebook, tugas, dan laporan praktikum **Deep Learning** menggunakan **
 
 ## Notebook dan Laporan
 
-Repository memuat **12 notebook** untuk **10 pertemuan** dan **8 laporan PDF**. Pada Praktikum 1 dan 2, notebook tugas terpisah dari notebook praktikum. Daftar berikut mengikuti berkas yang tersedia di repository; laporan PDF Praktikum 6 dan 10 belum tersedia.
+Repository memuat **12 notebook** untuk **10 pertemuan** dan **10 laporan PDF**. Pada Praktikum 1 dan 2, notebook tugas terpisah dari notebook praktikum. Notebook dan laporan PDF tersedia untuk seluruh pertemuan 1–10.
 
 | Praktikum | Notebook Praktikum | Tugas Individu | Laporan |
 | --- | --- | --- | --- |
@@ -36,15 +36,15 @@ Repository memuat **12 notebook** untuk **10 pertemuan** dan **8 laporan PDF**. 
 | 3 | [Praktikum3_DeepLearning.ipynb](Praktikum3/Praktikum3_DeepLearning.ipynb) | Bagian II pada notebook yang sama | [Laporan 3](Praktikum3/Habibi_Putra_Rizqullah-2411531001-Deep_Learning-B-Laporan3.pdf) |
 | 4 | [Program4.ipynb](Praktikum4/2411531001_Habibi_Putra_Rizqullah_Program4.ipynb) | Bagian II pada notebook yang sama | [Laporan 4](Praktikum4/2411531001_Habibi%20Putra%20Rizqullah_Laporan4.pdf) |
 | 5 | [Program5.ipynb](Praktikum5/2411531001_Habibi_Putra_Rizqullah_Program5.ipynb) | Bagian II pada notebook yang sama | [Laporan 5](Praktikum5/2411531001_Habibi%20Putra%20Rizqullah_Laporan5.pdf) |
-| 6 | [Program6.ipynb](Praktikum6/2411531001_Habibi_Putra_Rizqullah_Program6.ipynb) | Bagian II pada notebook yang sama | Belum tersedia |
+| 6 | [Program6.ipynb](Praktikum6/2411531001_Habibi_Putra_Rizqullah_Program6.ipynb) | Bagian II pada notebook yang sama | [Laporan 6](Praktikum6/2411531001_Habibi_Putra_Rizqullah_Laporan6.pdf) |
 | 7 | [Program7.ipynb](Praktikum7/2411531001_Habibi_Putra_Rizqullah_Program7.ipynb) | Bagian II pada notebook yang sama | [Laporan 7](Praktikum7/2411531001_Habibi_Putra_Rizqullah_Laporan7.pdf) |
 | 8 | [Program8.ipynb](Praktikum8/2411531001_Habibi%20Putra%20Rizqullah_Program8.ipynb) | Bagian II pada notebook yang sama | [Laporan 8](Praktikum8/2411531001_Habibi%20Putra%20Rizqullah_Laporan8.pdf) |
 | 9 | [Program9.ipynb](Praktikum9/2411531001_Habibi_Putra_Rizqullah_Program9.ipynb) | Bagian II pada notebook yang sama | [Laporan 9](Praktikum9/2411531001_Habibi_Putra_Rizqullah_Laporan9.pdf) |
-| 10 | [Program10.ipynb](Praktikum10/2411531001_Habibi_Putra_Rizqullah_Program10.ipynb) | Bagian II pada notebook yang sama | Belum tersedia |
+| 10 | [Program10.ipynb](Praktikum10/2411531001_Habibi_Putra_Rizqullah_Program10.ipynb) | Bagian II pada notebook yang sama | [Laporan 10](Praktikum10/2411531001_Habibi_Putra_Rizqullah_Laporan10.pdf) |
 
 ## Struktur Repository
 
-Setiap folder `Praktikum1/` hingga `Praktikum10/` menyimpan notebook untuk pertemuan terkait. Laporan PDF tersedia pada folder Praktikum 1–5 dan 7–9. Tautan berkas lengkap tercantum pada tabel di atas.
+Setiap folder `Praktikum1/` hingga `Praktikum10/` menyimpan notebook untuk pertemuan terkait. Laporan PDF tersedia pada seluruh folder Praktikum 1–10. Tautan berkas lengkap tercantum pada tabel di atas.
 
 ## Teknologi yang Digunakan
 
