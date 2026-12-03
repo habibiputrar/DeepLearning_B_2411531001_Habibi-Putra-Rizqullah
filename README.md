@@ -1,6 +1,6 @@
 # Praktikum Deep Learning
 
-Kumpulan notebook, tugas, dan laporan praktikum **Deep Learning** menggunakan **Python** dan **PyTorch**. Materi mencakup jaringan saraf untuk klasifikasi, pengolahan citra, serta prediksi data sekuensial dan deret waktu.
+Kumpulan notebook, tugas, dan laporan praktikum **Deep Learning** menggunakan **Python** dan **PyTorch**. Materi pertemuan 1–10 mencakup klasifikasi, prediksi sekuensial, pemrosesan bahasa, rekonstruksi, dan pembangkitan citra.
 
 | Identitas | Keterangan |
 | --- | --- |
@@ -18,10 +18,16 @@ Kumpulan notebook, tugas, dan laporan praktikum **Deep Learning** menggunakan **
 | [2](Praktikum2/) | Convolutional Neural Network (CNN) | MNIST | Klasifikasi digit tulisan tangan, pelatihan dan evaluasi model, visualisasi prediksi, serta perbandingan CNN dengan dua dan tiga lapisan konvolusi. |
 | [3](Praktikum3/) | Recurrent Neural Network (RNN) | Deret sinus dan cosinus sintetis | Pembentukan sequence, prediksi nilai berikutnya, visualisasi hasil, serta eksperimen ukuran hidden state. |
 | [4](Praktikum4/) | Long Short-Term Memory (LSTM) | Deret sinus dan cosinus sintetis | Perbandingan RNN dan LSTM, evaluasi Mean Squared Error (MSE), serta eksperimen hidden size dan jumlah layer. |
+| [5](Praktikum5/) | Gated Recurrent Unit (GRU) | Deret sintetis | Prediksi data sekuensial dengan GRU. |
+| [6](Praktikum6/) | Transformer dan Attention Mechanism | Teks contoh | Tokenisasi, embedding BERT, dan attention untuk pemrosesan bahasa. |
+| [7](Praktikum7/) | Autoencoder | MNIST | Representasi laten dan rekonstruksi citra. |
+| [8](Praktikum8/) | Generative Adversarial Network (GAN) | MNIST dan Fashion-MNIST | Pelatihan generator dan discriminator untuk sintesis citra. |
+| [9](Praktikum9/) | Variational Autoencoder (VAE) | MNIST | Rekonstruksi dan pembangkitan citra melalui ruang laten. |
+| [10](Praktikum10/) | Deep Belief Network (DBN) dan Capsule Network (CapsNet) | MNIST dan Fashion-MNIST | Perbandingan DBN, CapsNet, dan CNN, penambahan RBM, serta pengujian rotasi citra. |
 
 ## Notebook dan Laporan
 
-Repository memuat **6 notebook** dan **4 laporan PDF**. Pada Praktikum 1 dan 2, notebook tugas terpisah dari notebook praktikum. Pada Praktikum 3 dan 4, keduanya disusun dalam satu notebook melalui bagian **Praktikum** dan **Tugas Individu**.
+Repository memuat **12 notebook** untuk **10 pertemuan** dan **8 laporan PDF**. Pada Praktikum 1 dan 2, notebook tugas terpisah dari notebook praktikum. Daftar berikut mengikuti berkas yang tersedia di repository; laporan PDF Praktikum 6 dan 10 belum tersedia.
 
 | Praktikum | Notebook Praktikum | Tugas Individu | Laporan |
 | --- | --- | --- | --- |
@@ -29,29 +35,16 @@ Repository memuat **6 notebook** dan **4 laporan PDF**. Pada Praktikum 1 dan 2, 
 | 2 | [Praktikum2_DeepLearning.ipynb](Praktikum2/Praktikum2_DeepLearning.ipynb) | [Tugas_Praktikum2_DeepLearning.ipynb](Praktikum2/Tugas_Praktikum2_DeepLearning.ipynb) | [Laporan 2](Praktikum2/Habibi_Putra_Rizqullah-2411531001-Deep_Learning-B-Laporan2.pdf) |
 | 3 | [Praktikum3_DeepLearning.ipynb](Praktikum3/Praktikum3_DeepLearning.ipynb) | Bagian II pada notebook yang sama | [Laporan 3](Praktikum3/Habibi_Putra_Rizqullah-2411531001-Deep_Learning-B-Laporan3.pdf) |
 | 4 | [Program4.ipynb](Praktikum4/2411531001_Habibi_Putra_Rizqullah_Program4.ipynb) | Bagian II pada notebook yang sama | [Laporan 4](Praktikum4/2411531001_Habibi%20Putra%20Rizqullah_Laporan4.pdf) |
+| 5 | [Program5.ipynb](Praktikum5/2411531001_Habibi_Putra_Rizqullah_Program5.ipynb) | Bagian II pada notebook yang sama | [Laporan 5](Praktikum5/2411531001_Habibi%20Putra%20Rizqullah_Laporan5.pdf) |
+| 6 | [Program6.ipynb](Praktikum6/2411531001_Habibi_Putra_Rizqullah_Program6.ipynb) | Bagian II pada notebook yang sama | Belum tersedia |
+| 7 | [Program7.ipynb](Praktikum7/2411531001_Habibi_Putra_Rizqullah_Program7.ipynb) | Bagian II pada notebook yang sama | [Laporan 7](Praktikum7/2411531001_Habibi_Putra_Rizqullah_Laporan7.pdf) |
+| 8 | [Program8.ipynb](Praktikum8/2411531001_Habibi%20Putra%20Rizqullah_Program8.ipynb) | Bagian II pada notebook yang sama | [Laporan 8](Praktikum8/2411531001_Habibi%20Putra%20Rizqullah_Laporan8.pdf) |
+| 9 | [Program9.ipynb](Praktikum9/2411531001_Habibi_Putra_Rizqullah_Program9.ipynb) | Bagian II pada notebook yang sama | [Laporan 9](Praktikum9/2411531001_Habibi_Putra_Rizqullah_Laporan9.pdf) |
+| 10 | [Program10.ipynb](Praktikum10/2411531001_Habibi_Putra_Rizqullah_Program10.ipynb) | Bagian II pada notebook yang sama | Belum tersedia |
 
 ## Struktur Repository
 
-```text
-.
-├── Praktikum1/
-│   ├── Praktikum1_DeepLearning.ipynb
-│   ├── Tugas_Praktikum1_DeepLearning.ipynb
-│   └── Laporan 1 (.pdf)
-├── Praktikum2/
-│   ├── Praktikum2_DeepLearning.ipynb
-│   ├── Tugas_Praktikum2_DeepLearning.ipynb
-│   └── Laporan 2 (.pdf)
-├── Praktikum3/
-│   ├── Praktikum3_DeepLearning.ipynb
-│   └── Laporan 3 (.pdf)
-├── Praktikum4/
-│   ├── 2411531001_Habibi_Putra_Rizqullah_Program4.ipynb
-│   └── Laporan 4 (.pdf)
-└── README.md
-```
-
-Nama lengkap berkas laporan tersedia melalui tautan pada tabel di atas.
+Setiap folder `Praktikum1/` hingga `Praktikum10/` menyimpan notebook untuk pertemuan terkait. Laporan PDF tersedia pada folder Praktikum 1–5 dan 7–9. Tautan berkas lengkap tercantum pada tabel di atas.
 
 ## Teknologi yang Digunakan
 
@@ -63,6 +56,9 @@ Nama lengkap berkas laporan tersedia melalui tautan pada tabel di atas.
 | Pengolahan data dan tabel eksperimen | NumPy, pandas |
 | Dataset Iris, standardisasi, dan evaluasi klasifikasi | scikit-learn |
 | Grafik loss, akurasi, dan prediksi | Matplotlib |
+| Tokenisasi dan model BERT | Hugging Face Transformers |
+| DBN dan klasifikasi fitur RBM | scikit-learn: BernoulliRBM, LogisticRegression |
+| Progres pelatihan dan penyimpanan model | tqdm, joblib |
 
 ## Menjalankan Notebook
 
@@ -74,7 +70,7 @@ Nama lengkap berkas laporan tersedia melalui tautan pada tabel di atas.
 4. Periksa import pustaka, kemudian jalankan sel secara berurutan dari atas.
 5. Amati hasil pelatihan, grafik, tabel perbandingan, dan pembahasan pada notebook.
 
-Notebook Praktikum 2–4 memilih CUDA jika tersedia dan menggunakan CPU jika tidak tersedia. Pemilihan perangkat mengikuti kode pada notebook; lama pelatihan dapat berbeda antar-runtime.
+Pemilihan CPU atau GPU mengikuti kode dan konfigurasi setiap notebook. Pada Praktikum 10, DBN berjalan di CPU, sedangkan CNN dan CapsNet menggunakan GPU jika tersedia. Lama pelatihan dapat berbeda antar-runtime.
 
 ### Melalui Jupyter di Komputer Lokal
 
@@ -90,7 +86,7 @@ Gunakan Python yang kompatibel dengan versi PyTorch yang dipasang. Pasang `torch
 Pasang pustaka pendukung dan Jupyter Notebook:
 
 ```bash
-python -m pip install numpy pandas matplotlib scikit-learn notebook
+python -m pip install numpy pandas matplotlib scikit-learn notebook transformers tqdm joblib
 ```
 
 Jalankan Jupyter dari folder repository, lalu buka salah satu file `.ipynb`:
@@ -104,9 +100,9 @@ Panduan pemasangan dan perintah menjalankan Jupyter juga tersedia pada [dokument
 ## Dataset dan Hasil Eksperimen
 
 - **Iris** dimuat melalui `load_iris()` dari scikit-learn.
-- **MNIST** diunduh oleh torchvision ke folder `./data` saat notebook dijalankan dengan `download=True`; akses internet diperlukan pada unduhan pertama.
+- **MNIST dan Fashion-MNIST** diunduh oleh torchvision ke folder `./data` saat notebook dijalankan dengan `download=True`; akses internet diperlukan pada unduhan pertama.
 - **Data sinus dan cosinus** dibuat langsung di dalam notebook untuk eksperimen prediksi sekuensial.
 
-Notebook menyertakan output tersimpan berupa hasil evaluasi, grafik pelatihan, contoh prediksi, serta tabel eksperimen. Pembahasan lebih lanjut tersedia pada laporan PDF masing-masing praktikum.
+Notebook menyertakan output tersimpan berupa hasil evaluasi, grafik pelatihan, contoh prediksi, serta tabel eksperimen. Pembahasan tersedia di dalam notebook dan laporan PDF yang tercantum pada tabel.
 
 Hasil pelatihan dapat berubah sesuai inisialisasi model, konfigurasi eksperimen, perangkat, dan lingkungan pustaka. Gunakan parameter pada notebook saat membandingkan eksperimen yang sama.
